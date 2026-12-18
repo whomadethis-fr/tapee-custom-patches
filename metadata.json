@@ -1,0 +1,5 @@
+{
+  "name": "Tapee Custom Patches",
+  "description": "Patch catalog, compatibility target manager, fingerprint inspector, and Morphe manifest generator.",
+  "requestFramePermissions": []
+}
